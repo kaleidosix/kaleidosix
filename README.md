@@ -36,17 +36,17 @@ Outside of code I run a roller-skating community (NoBrak3s) and spend too much t
  
 ### 🚀 Projects
  
-**[trust_evaluation_testbed](https://github.com/6carty/trust_evaluation_testbed)** — A modular ROS2 + Gazebo simulation testbed that measures how trustworthy an autonomous robot appears to humans in real time, using a composite Reliability / Comfort / Safety score. Built as my final year dissertation.
+**[trust_evaluation_testbed](https://github.com/kaleidosix/trust_evaluation_testbed)** — A modular ROS2 + Gazebo simulation testbed that measures how trustworthy an autonomous robot appears to humans in real time, using a composite Reliability / Comfort / Safety score. Built as my final year dissertation.
  
-**[fashionfinder](https://github.com/6carty/fashionfinder)** — Full stack social platform built with Angular, TypeScript, Spring Boot and PostgreSQL. Community feed, likes, comments, user profiles — deployed with Docker Compose and a GitLab CI pipeline.
+**[fashionfinder](https://github.com/kaleidosix/fashionfinder)** — Full stack social platform built with Angular, TypeScript, Spring Boot and PostgreSQL. Community feed, likes, comments, user profiles — deployed with Docker Compose and a GitLab CI pipeline.
  
 ---
  
 ### 📊 GitHub Stats
  
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=6carty&show_icons=true&theme=default&hide_border=true&count_private=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=6carty&layout=compact&theme=default&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=kaleidosix&show_icons=true&theme=default&hide_border=true&count_private=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaleidosix&layout=compact&theme=default&hide_border=true" height="165"/>
 </p>
 ---
  
